@@ -1,0 +1,10 @@
+.nav-btn{
+    color: black;
+}
+.nav-btn a{
+    color: black;
+    text-decoration: none;
+}
+.carousel-control-prev-icon,.carousel-control-next-icon{
+    filter: invert(1);
+}

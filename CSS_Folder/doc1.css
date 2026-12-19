@@ -1,0 +1,47 @@
+#h1 {
+    font-family: Cambria;
+    border-style: double;
+    border-color: blue;
+    border-width: 15px;
+    border-radius: 10px;
+    border-style: groove;
+}
+
+#p1 {
+    font-family: 'Dancing Script', 'Courier New';
+    border: 10px dotted green;
+}
+
+#p2 {
+    /* font-family: cursive; */
+    border-top: 5px solid red;
+    border-bottom: 5px dotted blue;
+    border-left: 5px dashed green;
+    border-right: 5px double black;
+}
+
+#p3 {
+    font-family: 'Lucida Sans';
+    background: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet);
+    color: white;
+}
+
+.d1 {
+    font-style: italic;
+    font-weight: 300;
+    text-decoration: underline;
+    font-size: x-large;
+    text-decoration-color: red;
+    text-decoration-style: wavy;
+    color:white;
+}
+
+body {
+    background: linear-gradient(to bottom, pink, lightpink, white);
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-image: url("./img.jpg");
+    /* background-size: cover; */
+    background-position: center;
+    background-size: cover;
+}

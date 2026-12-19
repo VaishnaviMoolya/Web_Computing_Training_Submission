@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Hello Everyone</h1>
+    <button id="btn">Click Me</button>
+    <p>1. Paragrah1</p>
+    <p>2. Paragrah2</p>
+    <p>3. Paragrah3</p>
+    <script>
+        let btn = document.getElementById("btn");
+
+btn.addEventListener("click", function() {
+    let para = document.querySelectorAll("p");
+    let last_para = para[para.length - 1];
+    last_para.remove();
+});
+    </script>
+</body>
+</html>

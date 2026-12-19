@@ -1,0 +1,79 @@
+* Class:-
+document.getElementsByClassName("para")
+HTMLCollection(2) [p.para, p.para]0: p.para1: p.paralength: 2[[Prototype]]: HTMLCollection
+let paras = document.getElementsByClassName("para")
+undefined
+typeof(paras)
+'object'
+
+* Tag:-
+document.getElementsByClassName("para")
+HTMLCollection(2) [p.para, p.para]0: p.para1: p.paralength: 2[[Prototype]]: HTMLCollection
+let paras = document.getElementsByClassName("para")
+undefined
+typeof(paras)
+'object'
+
+* QuerySelector:-
+document.querySelector("h2")
+<h2 id="1jk">
+
+document.querySelector("para")
+null
+document.querySelectorAll("para")
+NodeList []
+
+document.querySelectorAll(".para")
+NodeList [ p.para, p.para ]
+
+document.querySelectorAll(".h2")
+NodeList []
+
+document.querySelectorAll("h2")
+NodeList [ h2#1jk, h2#lnm ]
+
+let paras= document.querySelectorAll(".para")
+undefined
+paras[1].innerHTML
+"This is a DOM html file.<br>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, aut voluptatibus tempora earum pariatur nobis nulla, reprehenderit voluptates laborum quo, provident veniam quis odio libero? Dicta dolore ut omnis nulla."
+paras[0].innerHTML
+"This is a DOM html file.<br>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, aut voluptatibus tempora earum pariatur nobis nulla, reprehenderit voluptates laborum quo, provident veniam quis odio libero? Dicta dolore ut omnis nulla."
+let heading= document.querySelectorAll("h2")
+undefined
+heading[0].innerHTML
+"This H2 Tag HEre"
+heading[1].innerHTML
+"This is another h2 tag used here"
+
+* Style :-
+let heading = document.getElementById("head")
+undefined
+heading
+<h1 id="head">
+
+heading.style
+CSSStyleProperties(0)
+
+heading.style.color ="red"
+"red"
+heading.style.fontSize = 30px
+Uncaught SyntaxError: identifier starts immediately after numeric literal debugger eval code:1:28
+heading.style.color ="green"
+"green"
+heading.style.fontSize = "30px"
+"30px"
+heading.style.fontSize = "70px"
+"70px"
+heading.style.border = "2px solid blue"
+"2px solid blue"
+heading.style.backgroundColor = "yellow"
+"yellow"
+
+​
+
+
+
+​
+

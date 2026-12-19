@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+div{
+    border: 2px solid black;
+    padding: 30px;
+    margin: 10px;
+}
+ .cont1{
+    height: 200px;
+    width: 1500px;
+    background-color: lightblue;
+    text-align: center;
+    display: flex;
+}
+ .cont2{
+    height: 200px;
+    width: 1500px;
+    background-color: lightgreen;
+    text-align: center;
+    display: flex;
+}
+ .cont3{
+    height: 400px;
+    width: 1500px;
+    background-color: lightcoral;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+ .inner{
+    height: 100px;
+    width: 300px;
+    background-color: lightgray;
+    text-align: center;
+    margin: 10px;
+ }
+ .middle{
+    height: 100px;
+    width: 300px;
+    background-color: lightgray ;
+    text-align: center;
+    margin: 10px;
+ }
+ .outer{
+    /* height: 100px; */
+    width: 200px;
+    background-color: lightgray;
+    text-align: center;
+    margin: 10px;
+ }

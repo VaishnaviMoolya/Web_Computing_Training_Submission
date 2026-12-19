@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Example 1</h1> 
+    <button id="btn">Click Here</button>
+    <p>1. Paragraph1 here</p>
+    <p>2. Paragraph1 here</p>
+    <p>3. Paragraph1 here. Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto doloribus impedit aut iste facilis beatae tempora, veniam, dicta ipsa ratione quaerat cum quos consequatur sed nobis minima accusamus, quia error.</p>
+    <script>
+        let btn = document.getElementById("btn");
+        btn.addEventListener("click", function(){
+            const paras = document.querySelectorAll("p");
+            paras.forEach(function(i){
+               i.style.backgroundColor ="red"; 
+            });
+        })
+    </script>
+</body>
+</html>

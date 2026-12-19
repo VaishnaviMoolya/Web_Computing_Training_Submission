@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>New Example</h1>
+    <button id="clk">Click Here</button>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eos nobis dolore, laboriosam eligendi esse optio labore incidunt ullam, repudiandae, voluptates doloribus libero dolorum possimus similique? Modi libero recusandae nobis eveniet?</p>
+    <script>
+        function change_apperance(){
+       document.querySelector("p").innerHTML = "Now paragrah will change after clicking in the button"
+        }
+    //    let btn = document.getElementById("clk")
+    //    btn.addEventListener("click", function(){
+    //     document.querySelector("p").innerHTML = "Now paragrah will change after clicking in the button"
+    //    })
+    //  let btn = document.getElementById("clk")
+    //    btn.addEventListener("mouseover", function(){
+    //     document.querySelector("p").innerHTML = "Now paragrah will change after mouse hover in the button"
+    //    })
+     let btn = document.getElementById("clk")
+       btn.addEventListener("mouseout", function(event){
+        console.log(event);
+        console.log("Event type", event.type);
+        document.querySelector("p").innerHTML = "Now paragrah will change after Mouse OUT in the button"
+       })
+    //  let btn = document.getElementById("clk")
+    //    btn.addEventListener("mousemove", change_apperance)
+    </script>
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        <!-- BootStrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+        <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Project HTML  -->
+    <link rel="stylesheet" href="Project.html">
+    <!-- Contact HTML -->
+     <link rel="stylesheet" href="contact.html">
+</head>
+
+<body>
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Vaishnavi</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="MainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse " id="#MainNavbar">
+                <ul class="navbar-nav">
+                    <li class="nav-item" style="font-size: 20px;"><a class="nav-link" href="#about">About Me</a></li>
+                    <li class="nav-item" style="font-size: 20px;"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item" style="font-size: 20px;"><a class="nav-link" href="Project.html">Projects</a></li>
+                    <li class="nav-item" style="font-size: 20px;"><a class="nav-link" href="#experience">Experience</a>
+                    </li>
+                    <li class="nav-item" style="font-size: 20px;"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Navbar Ends Here -->
+
+    <!-- Hero Section -->
+
+    <section class="bg-light d-flex min-vh-100 align-items-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Introduction -->
+                <div class="col-12 col-lg-6">
+                    <p class=" text-info text-uppercase fw-bold" style="font-size: 20px;">Hello, I'm</p>
+                    <h2 class=" display-3 fw-bold">Vaishnavi Moolya</h2>
+                    <h4 class="text-secondary">Aspiring Web Developer</h4>
+                    <p class="lead">Hello, I'm a student of Sarawati College of Engineering, studying Computer Science
+                        and Engineering(Data Science)</p>
+                    <p class="btn btn-primary btn-lg border border-3 border-secondary me-2"><a class="" href="Project.html" style="text-decoration: none;color: white;">View Project</a> </p>
+                    <p class="btn btn-outline-primary btn-lg border border-primary border-3 me-2"><a href="contact.html" style="text-decoration: none; color: black;"> Contact Me</a></p>
+                </div>
+                <div class="col-12 col-lg-6 text-center">
+                    <img src="pic.png" class="img-fluid rounded-circle border border-dark border-3"
+                        style="width: 300px; height: 400px;" alt="Profile Photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hero Section ends here -->
+
+    <!-- Main Content -->
+
+    <div class=" container-fluid p-3">
+        <div class="row g-2">
+
+            <!-- * Quick Navigation -->
+
+            <aside class="col-12 col-lg-3 border border-3">
+                <h4 class="fw-bold display-6 mt-3 mb-3">Quick Navigation</h4>
+                <div class=" btn border border-3 border-secondary mt-2 text-center p-3 rounded w-100"
+                    style="font-size: 20px;height: 70px;">
+                    <h5><img src="AboutMeIcon.png"
+                            style="height: 40px; width: 40px; padding-bottom: 5px; padding-right: 5px; text-align: center;"><a
+                            href="#about"> About
+                            Me</a></h5>
+                </div>
+                <div class=" btn border border-3 border-secondary mt-2 text-center  p-3 rounded w-100"
+                    style="font-size: 20px;height: 70px;">
+                    <h5><img src="SkillsIcon.png"
+                            style="height: 40px; width: 40px; padding-bottom: 5px; padding-right: 15px; text-align: center;"><a
+                            href="#skills">Skills</a>
+                    </h5>
+                </div>
+                <div class="nav-btn border border-3 border-secondary mt-2 text-center  p-3 rounded w-100"
+                    style="font-size: 20px;height: 70px;">
+                    <h5><img src="ProjectIcon.png"
+                            style="height: 40px; width: 40px; padding-bottom: 5px; padding-right: 15px; text-align: center;"><a
+                            href="Project.html"> Projects</a>
+                    </h5>
+                </div>
+                <div class="nav-btn border border-3 border-secondary mt-2 text-center  p-3 rounded w-100"
+                    style="font-size: 20px;height: 70px;">
+                    <h5><img src="ExperienceIcon.png"
+                            style="height: 40px; width: 40px; padding-bottom: 5px; padding-right: 15px; text-align: center;"><a
+                            href="#experience"> Experience</a>
+                    </h5>
+                </div>
+                <div class="nav-btn  border border-3 border-secondary mt-2 text-center  p-3 rounded w-100"
+                    style="font-size: 20px;height: 70px;">
+                    <h5><img src="ContactIcon.png"
+                            style="height: 40px; width: 40px; padding-bottom: 5px; padding-right: 15px; text-align: center;"><a
+                            href="contact.html"> Contact</a>
+                    </h5>
+                </div>
+            </aside>
+
+            <!-- End of Quick Navigation -->
+
+            <!--* Main Content Area -->
+
+            <main class="col-12 col-lg-9">
+                <!--1. About Me Section -->
+                <section id="about" class="border border-3  mt-2 ms-2 p-3 bg-light">
+                    <h4 class=" display-5 fw-bold">About Me</h4>
+                    <p class="lead mt-2" style="font-size: 20px;">
+                        Hello! I'm Vaishnavi Moolya, a passionate and curious learner with a growing interest in
+                        technology and web
+                        development. I enjoy exploring new technologies, learning new skills, and turning creative ideas
+                        into reality through code.
+                        <br>
+                        I'm continuously improving my technical abilities and building projects that help me grow as a
+                        developer. I believe every line of code is an opportunity to learn something new!
+                        <br>
+                        <b>**"Learning today, building tomorrow."**</b>
+                    </p>
+                </section>
+                <!-- About Me Section ends here -->
+                <!--2. Skills Section -->
+                <section id="skills" class="border border-3 mt-2 ms-2 p-3 bg-light">
+                    <h2 class=" display-5 fw-bold">My Technical Skills</h2>
+                    <h3 class=" lead mt-2" style="font-size: 20px;">
+                        - <img src="HTML.png" class="img-fluid rounded"
+                            style="height: 40px; width: 40px; padding-left: 10px;">HTML & CSS<br>
+                        - <img src="JavaScript.png" class="img-fluid rounded"
+                            style="height: 40px; width: 40px; padding-left: 10px;">JavaScript<br>
+                        - <img src="Java.png" class="img-fluid rounded"
+                            style="height: 40px; width: 40px; padding-left: 10px;">Java (Basic)<br>
+                        - <img src="React.png" class="img-fluid rounded"
+                            style="height: 40px; width: 40px; padding-left: 10px;">React.js (Basic)<br>
+                        - <img src="SQL.png" class="img-fluid rounded"
+                            style="height: 40px; width: 40px; padding-left: 10px;">SQL</h3>
+                </section>
+                <!-- Skills Section ends here -->
+                <!-- Experience -->
+                <section id="experience" class="border border-3 mt-2 ms-2 p-3 bg-light">
+                    <h2 class="display-5 fw-bold">Experience</h2>
+                    <h3 class="lead mt-2" style="font-size: 20px" ;>
+
+                        As an aspiring developer, I am at the beginning of my professional journey. I have been
+                        developing my technical knowledge through continuous learning, hands-on practice, and personal
+                        projects.
+
+                        I enjoy exploring new technologies, solving problems, and applying my knowledge to build
+                        creative and useful applications.
+
+                        I am always eager to learn, improve my skills, and gain practical experience through new
+                        opportunities.</h3>
+                </section>
+                <!-- Experience section ends here -->
+                <!-- Hobbies -->
+                <section id="hobbies" class="border border-3 mt-2 ms-2 p-3 bg-light">
+                    <h2 class="display-5 fw-bold">Hobbies</h2>
+                    <h3 class="lead mt-2" style="font-size: 20px;">"Creativity doesn't stop at coding. I love exploring
+                        new interests, learning new things, and making every moment meaningful."</h3>
+                    <div class="nav">
+                        <h3 style="font-size: 20px;">-Bharatnatyam<img src="DanceIcon.png" class="img-fluid rounded"
+                                style="height: 40px; width: 40px; padding-left: 10px;"></h3>
+                    </div>
+                    <div class="nav">
+                        <h3 style="font-size: 20px;">-Singing<img src="SingIcon.png" class="img-fluid rounded"
+                                style="height: 40px; width: 40px; padding-left: 10px;"></h3>
+                    </div>
+                    <div class="nav">
+                        <h3 style="font-size: 20px;">-Painting<img src="PaintIcon.png" class="img-fluid rounded"
+                                style="height: 40px; width: 40px; padding-left: 10px;"></h3>
+                    </div>
+                </section>
+                <!-- Hobbies section ends here -->
+            </main>
+        </div>
+    </div>
+
+    <!-- Main Content Area Ends -->
+
+    <!-- Footer -->
+
+    <footer class=" col-12 bg-dark text-light border border-3 mt-2 p-3">
+        <div class="row g-2">
+            <div class="col-12 col-lg-3">
+                <h4 class="fw-bold" style="font-style: italic;">Email:</h4>
+                <h6>vaishnavi.moolya25@ds.sce.edu.in</h6>
+            </div>
+            <div class="col-12 col-lg-3">
+                <h4 class="fw-bold" style="font-style: italic;">Contact Info:</h4>
+                <h6>+91 9245601193</h6>
+            </div>
+            <div class="col-12 col-lg-3 ">
+                <h4 class="fw-bold" style="font-style: italic;"><img src="linkedin.jpg"
+                        style="height: 40px; width: 40px;" class="image-fuid rounded mx-1">Linkedin:</h4>
+                <h6><a class="text-white" href="#linkedin">https://www.linkedin.com/</a></h6>
+            </div>
+            <div class="col-12 col-lg-3">
+                <h4 class="fw-bold" style="font-style: italic;"><img src="github.jpg" style="height: 40px; width: 40px;"
+                        class="img-fluid rounded mx-1">GitHub:</h4>
+                <h6><a class="text-white" href="#github">https://github.com/</a></h6>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Footer Ends Here -->
+</body>
+
+</html>

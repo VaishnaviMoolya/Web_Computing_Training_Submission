@@ -1,0 +1,105 @@
+// String Operation
+let first_name ="Vaishnavi"
+> console.log(first_name)
+Vaishnavi
+undefined
+> console.log(first_name.length)
+9
+undefined
+> first_name[3]
+'s'
+> first_name.at(4)
+'h'
+> first_name.at(-1)
+'i'
+> first_name.at(-2)
+'v'
+> first_name[-2]
+undefined
+> first_name.toUpperCase()
+'VAISHNAVI'
+first_name.toLowerCase()
+'vaishnavi'
+ let city = "__Mumbai__"
+undefined
+> console.log(city)
+__Mumbai__
+undefined
+> city.trim()
+'__Mumbai__'
+let subject = "javascript"
+undefined
+> console.log(subject)
+javascript
+undefined
+> subject.slice(3,6)
+'asc'
+> subject.slice(-6)
+'script'
+> subject.slice(-1,-6)
+''
+> subject.slice(-9,-6)
+'ava'
+> subject.endsWith("script")
+true
+> subject.endsWith("scrit")
+false
+> subject.startsWith("script")
+false
+> subject.startsWith("java")
+true
+> subject.startsWith("Java")
+false
+ subject.replace("java","Type")
+'Typescript'
+> console.log(subject)
+javascript
+undefined
+ subject = subject.replace("java","Type")
+'Typescript'
+> subject
+'Typescript'
+ let cities = ["Mumbai","Pune","Nashik","Nagpur",10]
+undefined
+> console.log(cities)
+[ 'Mumbai', 'Pune', 'Nashik', 'Nagpur', 10 ]
+undefined
+> console.log(cities[1])
+Pune
+undefined
+> cities.length
+5
+> cities.length[-1]
+undefined
+> cities[cities.length-1]
+10
+> cities[cities.length-2]
+'Nagpur'
+ cities[1]= "Nagpur"
+'Nagpur'
+> console.log(cities)
+[ 'Mumbai', 'Nagpur', 'Nashik', 'Nagpur', 10 ]
+undefined
+> cities.push("Thane")
+6
+> cities
+[ 'Mumbai', 'Nagpur', 'Nashik', 'Nagpur', 10, 'Thane' ]
+> cities.pop()
+'Thane'
+> cities
+[ 'Mumbai', 'Nagpur', 'Nashik', 'Nagpur', 10 ]
+> cities.indexOf("Nashik")
+2
+> cities.indexOf("nashik")
+-1
+> cities.indexOf("Nagpur")
+1
+ let fruits = ["Apple","Mango","Grapes"]
+undefined
+> cities.concat(fruits)
+[
+  'Mumbai', 'Nagpur',
+  'Nashik', 'Nagpur',
+  10,       'Apple',
+  'Mango',  'Grapes'
+]

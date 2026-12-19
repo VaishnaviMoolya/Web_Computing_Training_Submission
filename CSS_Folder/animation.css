@@ -1,0 +1,20 @@
+div{
+    height: 200px;
+    width: 400px;
+    background-color: green;
+    border: 2px solid black;
+    border-radius: 10px;
+    animation-name: MyAnimation;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-delay: 2s;
+}
+ /* @keyframes MyAnimation {
+    from {background-color: yellow;}
+    to {background-color: red;}
+ } */
+ @keyframes MyAnimation {
+    0% {background-color: yellow; left: 700px; top:0px}
+    50% {background-color: red; left:700px; top:700px}
+    100% {background-color: blue; left:0px; top:700px}
+ }

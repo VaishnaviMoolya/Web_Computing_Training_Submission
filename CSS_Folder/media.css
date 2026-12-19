@@ -1,0 +1,63 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: pink;
+}
+h1{
+    font-size: 30px;
+    font-weight: bold;
+    font-style: italic;
+}
+p{
+    font-size: 30px;
+    font-style: italic;
+}
+
+@media (min-width: 200px) {
+    body{
+        background-color: red;
+    }
+    h1{
+        font-size: 20px;
+    }
+   p{
+        font-size: 10px;
+        font-style: italic;
+    }
+}
+@media (min-width: 300px) {
+    body{
+        background-color: blue;
+    }
+    h1{
+        font-size: 30px;
+    }
+   p{
+        font-size: 20px;
+        font-style: normal;
+    }
+}
+@media (min-width: 768px) {
+    body{
+        background-color: lightgreen;
+    }
+    h1{
+        font-size: 50px;
+    }
+   p{
+        font-size: 30px;
+        font-style: italic;
+    }
+}
+@media (min-width: 996px) {
+   body{
+        background-color: lightblue;
+    }
+    h1{
+        font-size: 70px;
+    }
+   p{
+        font-size: 50px;
+        font-style: normal;
+    }
+}
